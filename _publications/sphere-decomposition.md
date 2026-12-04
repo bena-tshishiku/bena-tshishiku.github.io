@@ -6,7 +6,7 @@ excerpt: ''
 date: 2026-10-21
 venue: 'with C. Bregman'
 paperurl: ''
-citation: 'Preprint.'
+citation: 'Preprint. arxiv:2610.31798'
 
 ---
 

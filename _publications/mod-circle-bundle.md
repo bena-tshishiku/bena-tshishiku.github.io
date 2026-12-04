@@ -3,10 +3,10 @@ title: "Mapping class groups of circle bundles over a surface"
 collection: publications
 permalink: publication/mod-circle-bundle
 excerpt: ''
-date: 2023-01-01
+date: 2026-01-01
 venue: 'with L. Chen'
 paperurl: ''
-citation: 'Michigan Math J., to appear'
+citation: 'Michigan Math. J. 76 (2026) 2, 227-240.'
 
 ---
 

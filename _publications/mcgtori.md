@@ -3,7 +3,7 @@ title: "Mapping class groups of exotic tori and actions by SL(d,Z)"
 collection: publications
 permalink: publication/mgctori
 excerpt: ''
-date: 2023-05-01
+date: 2024-05-01
 venue: 'with M. Bustamante, M. Krannich, A. Kupers'
 paperurl: ''
 citation: 'Trans. Amer. Math. Soc. Ser. B 11 (2024), 1316-1349'

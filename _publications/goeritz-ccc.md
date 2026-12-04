@@ -3,7 +3,7 @@ title: "Convex-cocompact subgroups of the Goeritz group"
 collection: publications
 permalink: publication/goeritz-ccc
 excerpt: ''
-date: 2022-06-01
+date: 2024-06-01
 venue: ''
 paperurl: ''
 citation: 'Trans. Amer. Math. Soc. 377 (2024), no. 1, 271–322.'
