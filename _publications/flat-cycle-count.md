@@ -6,7 +6,7 @@ excerpt: ''
 date: 2022-09-01
 venue: 'with D. Studenmund'
 paperurl: ''
-citation: 'arxiv: 2206.11986'
+citation: 'Submitted. arxiv: 2206.11986'
 
 ---
 
